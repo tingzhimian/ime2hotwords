@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.dict
+*.history
+*.zip
+*-hotwords.txt
+*-hotwords-*.txt
+*-hotwords/
+*-candidates.tsv
+/output/
+/private/
